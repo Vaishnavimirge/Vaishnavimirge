@@ -200,24 +200,3 @@ I'm currently interested in opportunities related to:
 
 I'm continuously learning, building projects, and improving my skills in **Data Analytics, Data Science, and Machine Learning**.
 
-```
-
-### One important difference from Uday's profile
-
-I **wouldn't copy his README exactly**. The visual structure is a good inspiration, but your content should reflect **your actual resume**.
-
-Your current GitHub profile is showing web-development repositories prominently, including HTML/CSS projects, Expense Tracker, Notes App and Real-Time Chat App. :contentReference[oaicite:2]{index=2}
-
-After adding this README, pin these four projects:
-
-**1.** 🛍️ Fashion Store Sales Analysis  
-**2.** 📈 Financial Market News – Sentiment Analysis  
-**3.** 📊 Power BI Dashboard — when finished  
-**4.** 🏟️ Sportsphere
-
-That combination will make the profile look much closer to the style you like **while still presenting you as a Data Analytics/Data Science candidate**. :contentReference[oaicite:3]{index=3}
-```
-
-[1]: https://github.com/udaysharmadev/udaysharmadev "GitHub - udaysharmadev/udaysharmadev · GitHub"
-[2]: https://github.com/Vaishnavimirge "Vaishnavimirge (Vaishnavi Mirge) · GitHub"
-
