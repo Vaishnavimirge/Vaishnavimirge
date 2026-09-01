@@ -157,21 +157,6 @@ I'm currently interested in opportunities related to:
 
 ---
 
-## 📊 Contribution Activity
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vaishnavimirge\&theme=github-compact)
-
----
-
-## 📈 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vaishnavimirge&show_icons=true&theme=default&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishnavimirge&layout=compact&theme=default&hide_border=true" height="165"/>
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
