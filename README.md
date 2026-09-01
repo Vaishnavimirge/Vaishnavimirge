@@ -1,36 +1,50 @@
-# Hi, I'm Vaishnavi Mirge 👋
 
-### Computer Science Engineer | Data Analytics | Data Science
+# Hey 👋, I'm Vaishnavi Mirge
 
-Computer Science Engineering graduate with a strong interest in **Data Science, Machine Learning, and Data Analytics**.
+### 📊 Data Analytics | Data Science | Machine Learning
 
-I enjoy working with data, finding meaningful insights, and solving real-world problems using **Python, SQL, Excel, and Power BI**.
+🎓 Computer Science Engineering Graduate  
+📍 India  
+💡 Interested in Data Analytics, Data Science & Machine Learning  
+📈 Passionate about turning data into meaningful insights
 
 ---
 
-## 🛠️ Skills
+## 🚀 About Me
+
+I'm a Computer Science Engineering graduate with a strong interest in **Data Analytics, Data Science, and Machine Learning**.
+
+I enjoy working with data, discovering patterns, creating visualizations, and solving real-world problems using analytical tools and technologies.
+
+Currently focusing on building practical projects using **Python, SQL, Excel, Power BI, and Machine Learning**.
+
+---
+
+## 🛠️ Tech Stack
 
 ### 📊 Data & Analytics
-- SQL
-- Advanced Excel
-- Power BI
-- Power Query
-- DAX
-- Data Analysis
-- Data Visualization
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ### 🐍 Programming
-- Python
-- Java
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### 🗄️ Databases
-- MySQL
-- MongoDB
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 🔧 Tools
-- Git
-- GitHub
-- MS Office
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -38,11 +52,11 @@ I enjoy working with data, finding meaningful insights, and solving real-world p
 
 ### 🛍️ Fashion Store Sales Analysis
 
-**Microsoft Excel | Pivot Tables | VLOOKUP | XLOOKUP | Dashboard**
+**Microsoft Excel | Pivot Tables | VLOOKUP | XLOOKUP | Data Analysis**
 
-Analyzed fashion store sales data using Excel, Pivot Tables, VLOOKUP/XLOOKUP, and dashboards to identify key sales trends.
+An Excel-based sales analysis project focused on analyzing fashion store sales data, performing calculations, creating Pivot Tables, and presenting insights through a dashboard.
 
-🔗 [View Project](https://github.com/Vaishnavimirge/fashion-store-sales-analysis)
+🔗 **[View Project](https://github.com/Vaishnavimirge/fashion-store-sales-analysis)**
 
 ---
 
@@ -50,17 +64,17 @@ Analyzed fashion store sales data using Excel, Pivot Tables, VLOOKUP/XLOOKUP, an
 
 **Python | NLP | Machine Learning | Pandas | NumPy**
 
-Developed a Python-based project to analyze the sentiment of financial market news and apply machine-learning concepts for sentiment prediction.
+A Python-based project focused on analyzing the sentiment of financial market news and applying machine-learning concepts for sentiment prediction.
 
-🔗 [View Project](https://github.com/Vaishnavimirge/financial-market-news-sentiment-analysis)
+🔗 **[View Project](https://github.com/Vaishnavimirge/financial-market-news-sentiment-analysis)**
 
 ---
 
 ### 🏟️ Sportsphere – AI-Powered Sports Community
 
-Developed a platform for athlete profiles, talent discovery, social engagement, real-time messaging, and AI assistance.
+An AI-powered sports community platform designed for athletes, coaches, organizations, and sponsors.
 
-The platform enables athletes, coaches, organizations, and sponsors to connect and discover opportunities.
+The platform includes athlete profiles, talent discovery, social engagement, real-time communication, and AI assistance.
 
 ---
 
@@ -68,30 +82,32 @@ The platform enables athletes, coaches, organizations, and sponsors to connect a
 
 **Power BI | Power Query | DAX**
 
-Currently developing an interactive Power BI dashboard for sales analysis.
+An interactive Power BI dashboard currently being developed for sales analysis and business insights.
 
-🔗 Coming soon
+🚧 **Currently in Progress**
 
 ---
 
 ## 💼 Experience
 
-### Data Science & Machine Learning Intern
-**YBI Foundation** | July 2024
+### 🔹 Data Science & Machine Learning Intern
 
-- Performed data preprocessing and exploratory data analysis (EDA) using Python.
-- Applied machine learning techniques using Scikit-learn.
-- Built and evaluated predictive models.
+**YBI Foundation**
+
+- Performed data preprocessing and exploratory data analysis using Python.
+- Applied machine-learning techniques using Scikit-learn.
+- Worked with datasets to build and evaluate machine-learning models.
 
 ---
 
 ## 💻 Virtual Experience
 
-### Deloitte – Data Analytics Job Simulation
-**Forage | Virtual Experience | Jun 2026 – Aug 2026**
+### 🔹 Deloitte Data Analytics Job Simulation
 
-- Completed practical data analysis tasks as part of Deloitte's Data Analytics Job Simulation.
-- Applied data analysis techniques to solve business-related problems.
+**Forage**
+
+- Completed practical data-analysis tasks in a simulated professional environment.
+- Applied analytical techniques to business-related data.
 - Worked on tasks involving data analysis and forensic technology.
 
 ---
@@ -100,14 +116,11 @@ Currently developing an interactive Power BI dashboard for sales analysis.
 
 ### Bachelor of Engineering – Computer Science Engineering
 
-**Shri Sant Gajanan Maharaj College Of Engineering, Shegaon, Maharashtra**
+**Shri Sant Gajanan Maharaj College Of Engineering, Shegaon**
 
 **2022 – 2026**
 
 **CGPA: 8.05 / 10**
-
-- HSC – 70%
-- SSC – 81%
 
 ---
 
@@ -120,36 +133,91 @@ Currently developing an interactive Power BI dashboard for sales analysis.
 
 ---
 
-## 📚 Currently Building
+## 📚 Currently Learning
 
-- 📊 Power BI Dashboard
-- 📈 Data Analytics Projects
-- 🐍 Python Data Analysis Projects
-- 🗃️ SQL Projects
+```text
+📊 Power BI & DAX
+🗃️ SQL
+🐍 Python for Data Analysis
+📈 Data Analytics
+🤖 Machine Learning
+````
 
 ---
 
 ## 🎯 Career Interests
 
-I'm interested in entry-level opportunities in:
+I'm currently interested in opportunities related to:
 
-- Data Analytics
-- Data Science
-- Business Analytics
-- Machine Learning
+* 📊 Data Analyst
+* 📈 Data Science
+* 💼 Business Analyst
+* 📉 Business Analytics
+* 🤖 Machine Learning
 
 ---
 
-## 🔗 Connect With Me
+## 📊 Contribution Activity
 
-📧 **Email:** [vaishnavimirge93@gmail.com](mailto:vaishnavimirge93@gmail.com)
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vaishnavimirge\&theme=github-compact)
 
-💼 **LinkedIn:** [linkedin.com/in/vaishnavi-mirge-77b07627](https://www.linkedin.com/in/vaishnavi-mirge-77b07627/)
+---
 
-🐙 **GitHub:** [github.com/Vaishnavimirge](https://github.com/Vaishnavimirge)
+## 📈 GitHub Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vaishnavimirge&show_icons=true&theme=default&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishnavimirge&layout=compact&theme=default&hide_border=true" height="165"/>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Vaishnavimirge&theme=default&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/vaishnavi-mirge-77b07627/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:vaishnavimirge93@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
 
 ---
 
 ### ⭐ Thanks for visiting my profile!
 
-I'm continuously learning, building projects, and improving my skills in Data Analytics and Data Science.
+I'm continuously learning, building projects, and improving my skills in **Data Analytics, Data Science, and Machine Learning**.
+
+```
+
+### One important difference from Uday's profile
+
+I **wouldn't copy his README exactly**. The visual structure is a good inspiration, but your content should reflect **your actual resume**.
+
+Your current GitHub profile is showing web-development repositories prominently, including HTML/CSS projects, Expense Tracker, Notes App and Real-Time Chat App. :contentReference[oaicite:2]{index=2}
+
+After adding this README, pin these four projects:
+
+**1.** 🛍️ Fashion Store Sales Analysis  
+**2.** 📈 Financial Market News – Sentiment Analysis  
+**3.** 📊 Power BI Dashboard — when finished  
+**4.** 🏟️ Sportsphere
+
+That combination will make the profile look much closer to the style you like **while still presenting you as a Data Analytics/Data Science candidate**. :contentReference[oaicite:3]{index=3}
+```
+
+[1]: https://github.com/udaysharmadev/udaysharmadev "GitHub - udaysharmadev/udaysharmadev · GitHub"
+[2]: https://github.com/Vaishnavimirge "Vaishnavimirge (Vaishnavi Mirge) · GitHub"
+
