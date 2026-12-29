@@ -157,13 +157,6 @@ I'm currently interested in opportunities related to:
 
 ---
 
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vaishnavimirge&theme=default&hide_border=true" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
