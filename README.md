@@ -1,5 +1,5 @@
 
-# Hey 👋, I'm Vaishnavi Mirge
+# Hey , I'm Vaishnavi Mirge
 
 ### 📊 Data Analytics | Data Science | Machine Learning
 
